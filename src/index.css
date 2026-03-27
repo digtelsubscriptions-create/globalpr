@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Angled card like the reference image */
+.angled-card {
+  border-radius: 1.75rem;
+  /* similar to rounded-3xl */
+  overflow: hidden;
+  clip-path: polygon(0 0,
+      /* top-left */
+      85% 0,
+      /* near top-right */
+      100% 12%,
+      /* angled cut */
+      100% 100%,
+      /* bottom-right */
+      0 100%
+      /* bottom-left */
+    );
+  background: #020617;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+body {
+  cursor: none !important;
+  background-color: #020305;
+  color: #ffffff;
+}
+
+* {
+  cursor: none !important;
+}
